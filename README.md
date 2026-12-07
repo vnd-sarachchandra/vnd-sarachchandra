@@ -1,4 +1,4 @@
-# Hello, I'm Vangara N. D. S. Chandra 👋
+# Hello, I'm V.N.D.Sarath Chandra 👋
 
 ### Finance Professional | Costing | Financial Economics | Technology Enthusiast
 
